@@ -1,9 +1,20 @@
+    - path: 
+      image: "/files/profiles/"
+      title: "Is There Only One Correct Analysis?" 
+      author: "Peer-Ole Jacobsen"
+      date: 2026-12-08
+
+    - path: 
+      image: "/files/profiles/"
+      title: "Open Science in the Humanities" 
+      author: "Guest Speaker: Brecht Liefsoens"
+      date: 2026-11-24
 
     - path: 
       image: "/files/images/researchsurvivalgame.jpeg"
       title: "Let's Play Open Science Games" 
       author: "KU Leuven Libraries"
-      date: 2026-10-20T16:00:00
+      date: 2026-10-20
 
     - path: 
       image: "/files/profiles/"
